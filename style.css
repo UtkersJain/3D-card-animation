@@ -1,0 +1,158 @@
+* {
+    margin: 0 ;
+    padding: 0 ;
+    box-sizing: border-box ;
+}
+
+html , body {
+    height: 100% ;
+    width: 100% ;
+    font-family: 'Vollkorn', serif;
+    background-image: "images/bg.jpg" ;
+
+}
+
+body {
+    background-image: url("images/backImg.jpg") ;
+    background-size: cover ;
+    background-position: center ;
+    background-repeat: no-repeat ;
+    background-attachment: fixed ;
+}
+
+nav {
+    height: 100px ;
+    width: 100% ;
+    display: flex ;
+    align-items: center ;
+    justify-content: space-between ;
+    background-color: transparent ;
+    padding: 8px 20px ;
+    font-family: monospace ;
+    margin-bottom: 50px ;
+    /* border: 5px solid white ; */
+}
+
+.nav1 {
+    margin-left: 30px ;
+    display: flex ;
+    align-items: center ;
+    justify-content: center ;
+}
+
+.nav1 h3 {
+    color: rgb(6, 6, 6) ;
+    font-size: 25px ;    
+}
+
+.nav2 {
+    
+    display: flex ;
+    align-items: center ;   
+    justify-content: center ;
+    align-items: center ;
+    gap: 40px ;
+    margin-right: 70px ;
+}
+
+
+
+
+.nav2 button:hover {
+    background-color: rgba(47, 47, 47,0.6) ;
+    opacity: 0.8 ;
+    transition: all 0.3s ease-in-out ;
+    transform: scale(1.1) ;
+}
+
+.nav2 button {
+    padding: 10px 20px ;
+    border-radius: 5px ;
+    border: none ;
+    background-color: transparent ;
+    color: white ;
+    font-size: 20px ;
+    cursor: pointer ;
+    transition: all 0.3s ease-in-out ;
+    border: 2px solid white ;
+    border-radius: 25px;
+    opacity: 0.6;
+}
+
+.slider{
+    perspective:2000px;
+}
+
+.carousel{
+    position:relative;
+    width:100%;
+    height:500px;
+    transform-style:preserve-3d;
+}
+
+.card{
+    position:absolute;
+    left:50%;
+    top:50%;
+
+    width:220px;
+    height:360px;
+
+    margin-left:-110px;
+    margin-top:-180px;
+
+    transition:
+        transform 1.2s ease,
+        opacity 1.2s ease;
+
+    border-radius:20px;
+    overflow:hidden;
+
+    box-shadow:
+        0 10px 20px rgba(0,0,0,0.15),
+        0 25px 50px rgba(0,0,0,0.25),
+        0 40px 80px rgba(0,0,0,0.35);
+
+    border:1px solid rgba(255,255,255,0.25);
+}
+
+.card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+.card::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    border-radius:20px;
+
+    background:linear-gradient(
+        135deg,
+        rgba(255,255,255,0.35),
+        rgba(255,255,255,0)
+    );
+
+    pointer-events:none;
+}
+
+.card::after{
+    content:"";
+    position:absolute;
+
+    width:80%;
+    height:25px;
+
+    left:10%;
+    bottom:-18px;
+
+    background:rgba(0,0,0,0.4);
+
+    filter:blur(18px);
+
+    border-radius:50%;
+
+    z-index:-1;
+}
